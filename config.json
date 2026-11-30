@@ -131,16 +131,8 @@
       "ext": "BbkqLive"
     },
     {
-      "key": "drpy_js_百忙无果",
-      "name": "🌟免扫4k",
-      "type": 3,
-      "api": "./ext/drpy2_xyq.min.js",
-      "ext": "./ext/百忙无果.js",
-      "jar": "./jar/custom_spider.jar;md5;eed040a6247f375adbff7ec181f8e0d6"
-    },
-    {
       "key": "藤藤",
-      "name": "🌟免扫4k·藤藤",
+      "name": "🌟免扫4k",
       "type": 3,
       "api": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/drpy2.min.js",
       "ext": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/藤藤.png",
