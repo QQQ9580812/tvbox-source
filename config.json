@@ -137,6 +137,22 @@
       "api": "./ext/drpy2.min.js",
       "ext": "./ext/百忙无果.js",
       "jar": "./jar/custom_spider.jar;md5;eed040a6247f375adbff7ec181f8e0d6"
+    },
+    {
+      "key": "藤藤",
+      "name": "🌟免扫4k·藤藤",
+      "type": 3,
+      "api": "./ext/drpy2.min_2.js",
+      "ext": "./ext/藤藤.js",
+      "jar": "./jar/spider.jar;md5;6a76cdc9723c3c3683309edd51acf2b8"
+    },
+    {
+      "key": "小爱",
+      "name": "🍎免扫2k",
+      "type": 3,
+      "api": "./ext/drpy2.min_2.js",
+      "ext": "./ext/小爱.js",
+      "jar": "./jar/spider.jar;md5;6a76cdc9723c3c3683309edd51acf2b8"
     }
   ],
   "parses": [
