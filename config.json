@@ -1,24 +1,150 @@
 {
   "sites": [
     {
+      "name": "🚀┃瓜子┃秒播",
+      "key": "Guazi",
+      "type": 3,
+      "api": "csp_GuaziAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "Guazi"
+    },
+    {
+      "name": "📦┃师兄┃APP",
+      "key": "AppV7Dsx",
+      "type": 3,
+      "api": "csp_AppV7Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "AppV7Dsx"
+    },
+    {
+      "name": "📦┃浮舟┃APP",
+      "key": "AppV7Fz",
+      "type": 3,
+      "api": "csp_AppV7Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "AppV7Fz"
+    },
+    {
+      "name": "📦┃星野┃APP",
+      "key": "AppV7Xy",
+      "type": 3,
+      "api": "csp_AppV7Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "AppV7Xy"
+    },
+    {
+      "name": "📦┃织锦┃APP",
+      "key": "AppV7Zjdr",
+      "type": 3,
+      "api": "csp_AppV7Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "AppV7Zjdr"
+    },
+    {
+      "name": "📦┃玄珠┃APP",
+      "key": "AppV7Xyz",
+      "type": 3,
+      "api": "csp_AppV7Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "AppV7Xyz"
+    },
+    {
+      "name": "📦┃衔梦┃APP",
+      "key": "AppV7Xnm",
+      "type": 3,
+      "api": "csp_AppV7Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "AppV7Xnm"
+    },
+    {
+      "name": "📦┃鸣泉┃APP",
+      "key": "AppV7Mtq",
+      "type": 3,
+      "api": "csp_AppV7Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "AppV7Mtq"
+    },
+    {
+      "name": "📦┃琳琅┃APP",
+      "key": "AppV7Llq",
+      "type": 3,
+      "api": "csp_AppV7Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "AppV7Llq"
+    },
+    {
+      "name": "📦┃衔石┃APP",
+      "key": "AppV7Xsz",
+      "type": 3,
+      "api": "csp_AppV7Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "AppV7Xsz"
+    },
+    {
+      "name": "📦┃星海┃APP",
+      "key": "AppV7Xhr",
+      "type": 3,
+      "api": "csp_AppV7Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "AppV7Xhr"
+    },
+    {
+      "name": "🏆┃瓜子┃体育",
+      "key": "GuaziLive",
+      "type": 3,
+      "api": "csp_GuaziLiveAmns",
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 1,
+      "ext": "GuaziLive"
+    },
+    {
+      "name": "🏆┃叭叭┃体育",
+      "key": "BbkqLive",
+      "type": 3,
+      "api": "csp_BbkqLiveAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "BbkqLive"
+    },
+    {
       "key": "drpy_js_百忙无果",
       "name": "🌟免扫4k",
       "type": 3,
       "api": "./ext/drpy2.min.js",
       "ext": "./ext/百忙无果.js",
-      "jar": "./jar/custom_spider.jar;md5;eed040a6247f375adbff7ec181f8e0d6",
-      "_aggregate_from": "2",
-      "_site_key": "ff9eda1ac8446e24b08dc3b0a514862f"
+      "jar": "./jar/custom_spider.jar;md5;eed040a6247f375adbff7ec181f8e0d6"
     },
     {
       "key": "藤藤",
-      "name": "🌟免扫4k",
+      "name": "🌟免扫4k·藤藤",
       "type": 3,
       "api": "./ext/drpy2.min_2.js",
       "ext": "./img/藤藤.png",
-      "jar": "./jar/spider.jar",
-      "_aggregate_from": "2",
-      "_site_key": "5ea44a9c037edd46e1afc2fb3524301b"
+      "jar": "./jar/spider.jar;md5;6a76cdc9723c3c3683309edd51acf2b8"
     },
     {
       "key": "小爱",
@@ -26,15 +152,23 @@
       "type": 3,
       "api": "./ext/drpy2.min_2.js",
       "ext": "./img/小爱.png",
-      "jar": "./jar/spider.jar",
-      "_aggregate_from": "2",
-      "_site_key": "2aeb75c9caccb52ec2166fd52e45be2f"
+      "jar": "./jar/spider.jar;md5;6a76cdc9723c3c3683309edd51acf2b8"
     }
   ],
   "parses": [
     {
+      "name": "嗷呜",
+      "type": 0,
+      "url": "https://free.maccms.xyz?url="
+    },
+    {
+      "name": "真帅",
+      "type": 0,
+      "url": "https://jx.77flv.cc/?url="
+    },
+    {
       "name": "定制接口",
-      "type": "1",
+      "type": 1,
       "url": "http://121.40.174.45:666/Smdy/Baomihua?token=yB6HLdkc&url=",
       "ext": {
         "flag": [
@@ -54,14 +188,110 @@
       }
     }
   ],
-  "lives": [],
-  "doh": [],
+  "lives": [
+    {
+      "name": "Kimentanm",
+      "type": 0,
+      "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "playerType": 2
+    },
+    {
+      "name": "综合直播",
+      "type": 0,
+      "playerType": 2,
+      "url": "http://193.123.86.190:14888/TV/iptv.php",
+      "ua": "bingcha/1.1 (mianfeifenxiang) "
+    },
+    {
+      "key": "KafLive",
+      "name": "咖啡体育",
+      "type": 3,
+      "api": "csp_KafLiveAmns",
+      "playerType": 2
+    },
+    {
+      "name": "虎牙一起看",
+      "type": 0,
+      "url": "https://sub.ottiptv.cc/huyayqk.m3u",
+      "playerType": 2,
+      "timeout": 10,
+      "ua": "okHttp/Mod-1.5.0.0"
+    },
+    {
+      "name": "斗鱼一起看",
+      "type": 0,
+      "url": "https://sub.ottiptv.cc/douyuyqk.m3u",
+      "playerType": 2,
+      "timeout": 10,
+      "ua": "okHttp/Mod-1.5.0.0"
+    },
+    {
+      "name": "B站直播",
+      "type": 0,
+      "url": "https://sub.ottiptv.cc/bililive.m3u",
+      "playerType": 2,
+      "timeout": 10,
+      "ua": "okHttp/Mod-1.5.0.0"
+    },
+    {
+      "name": "YY轮播",
+      "type": 0,
+      "url": "https://sub.ottiptv.cc/yylunbo.m3u",
+      "playerType": 2,
+      "timeout": 10,
+      "ua": "okHttp/Mod-1.5.0.0"
+    }
+  ],
+  "doh": [
+    {
+      "name": "阿里",
+      "url": "https://dns.alidns.com/dns-query",
+      "ips": ["223.5.5.5", "223.6.6.6", "2400:3200::1"]
+    },
+    {
+      "name": "腾讯",
+      "url": "https://doh.pub/dns-query",
+      "ips": ["119.29.29.29", "119.28.28.28", "2402:4e00::"]
+    },
+    {
+      "name": "360",
+      "url": "https://doh.360.cn/dns-query",
+      "ips": ["101.226.4.6", "218.30.118.6"]
+    },
+    {
+      "name": "Cloudflare",
+      "url": "https://cloudflare-dns.com/dns-query",
+      "ips": ["1.1.1.1", "1.0.0.1", "2606:4700:4700::1111", "2606:4700:4700::1001"]
+    },
+    {
+      "name": "Google",
+      "url": "https://dns.google/dns-query",
+      "ips": ["8.8.8.8", "8.8.4.4"]
+    }
+  ],
   "ads": [],
   "proxy": [],
-  "rules": [],
-  "ijk": "",
+  "rules": [
+    {
+      "name": "cl",
+      "hosts": ["magnet"],
+      "regex": ["最 新", "直 播", "更 新"]
+    },
+    {
+      "name": "火山嗅探",
+      "hosts": ["huoshan.com"],
+      "regex": ["item_id="]
+    },
+    {
+      "name": "抖音嗅探",
+      "hosts": ["douyin.com"],
+      "regex": ["is_play_url="]
+    }
+  ],
+  "ijk": [],
   "flags": [],
-  "wallpaper": "",
-  "spider": "./jar/0213f017ffc1b0ffc289883771ca2c5a.jpg;md5;231915407140da7d4319728bf4266174",
-  "logo": ""
+  "spider": "./jar/amns_spider.jar;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+  "logo": "./img/EC508FBD046D33EC4832BB76B63B6C94.gif",
+  "danmaku": "http://127.0.0.1:2525/danmu?name={name}&epid={episode}",
+  "wallpaper": "./jar/0213f017ffc1b0ffc289883771ca2c5a.jpg"
 }
